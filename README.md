@@ -5,6 +5,12 @@ A real-time multiplayer Tic-Tac-Toe game with server-authoritative architecture.
 **Tech Stack**: Flutter (Dart) + Nakama (TypeScript Runtime) + PostgreSQL
 **Platforms**: Web, Android, iOS — single codebase
 
+## Live demo
+
+Try the hosted build in your browser:
+
+**[http://209.182.232.93/tictactoe](http://209.182.232.93/tictactoe)**
+
 ---
 
 ## Quick Start (macOS)
@@ -32,6 +38,7 @@ cd client && flutter pub get && flutter run -d chrome
 
 ## Table of Contents
 
+- [Live demo](#live-demo)
 - [Features](#features)
 - [Architecture](#architecture)
 - [Project Structure](#project-structure)
