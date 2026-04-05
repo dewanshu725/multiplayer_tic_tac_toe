@@ -1,0 +1,27 @@
+name: tictactoe-dev
+data_dir: "./data/"
+
+logger:
+  stdout: true
+  level: "debug"
+  format: "json"
+
+console:
+  port: 7351
+  username: "admin"
+  password: "password"
+
+socket:
+  response_headers:
+    - "Access-Control-Allow-Origin=*"
+    - "Access-Control-Allow-Methods=GET,HEAD,POST,PUT,DELETE,PATCH,OPTIONS"
+    - "Access-Control-Allow-Headers=Accept,Authorization,Content-Type,X-Requested-With"
+    - "Access-Control-Max-Age=3600"
+
+runtime:
+  js_entrypoint: "index.js"
+
+matchmaker:
+  interval_sec: 5
+  max_intervals: 6
+  rev_precision: true

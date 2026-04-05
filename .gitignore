@@ -1,0 +1,38 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / editor
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+*.swp
+*.swo
+*~
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Cursor
+.cursor/
+
+# Nakama runtime data
+nakama/data/.cookie
+nakama/nakama
+
+# Docker volumes & data
+pgdata/
+docker-data/
+
+# Logs
+*.log
+
+# Build output served by nginx
+web-build/
+
+# SSL certificates
+certbot/
